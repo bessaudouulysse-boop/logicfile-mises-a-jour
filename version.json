@@ -1,0 +1,4 @@
+{
+ "data": "{\"version\":\"0.5.1\",\"date\":\"2026-12-23\",\"notes\":{\"fr\":[\"LogicFile se met à jour tout seul : un bouton « Mettre à jour » apparaît quand une nouvelle version sort.\",\"Nouvelle commande !update dans la barre d'adresse.\"],\"en\":[\"LogicFile updates itself: an “Update now” button appears when a new version comes out.\",\"New !update command in the address bar.\"]},\"url\":\"https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.5.1_x64-setup.exe\",\"sha256\":\"b3d88272c07b21cabb8c367e7203dbf6e442c0bd9ab42163bc1acb211d22cba1\",\"bytes\":13159026}",
+ "signature": "untrusted comment: signature from tauri secret key\nRUSfETP+YJ8UJQD59NOaq03qEEHapBFHp1Lrju9pPLmc+i+1snHQgyHChsLoD0dkol8nbZ2QEhl/mB63NgEETPc/FhZJ39lm/A0=\ntrusted comment: timestamp:1798069640\tfile:fiche.json\nRgo064sntKXceVFkrzX0QWqJUxbmLdnX/zHF5jeg5BORN0zmid435QKs5zetj5bXnNEfiuSLbDcRdkb1AMAcBQ==\n"
+}
