@@ -2,11 +2,13 @@
 
 LogicFile lit ce dépôt pour savoir si une nouvelle version existe. Chaque version est signée, et LogicFile refuse tout fichier modifié.
 
-Dernière version : [LogicFile 0.8.0 pour Windows](https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.8.0_x64-setup.exe)
+Dernière version : [LogicFile 0.8.1 pour Windows](https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.8.1_x64-setup.exe)
 
-- Nouveau bouton « Connecter » : relie tes projets Godot, Unity et Arduino, ou n'importe quel dossier.
-- Pose un fichier n'importe où dans le projet : deux secondes plus tard il est dans le bon dossier, et les liens sont corrigés.
-- Les projets de ton PC sont trouvés tout seuls. Le bouton est aussi dans la barre du haut quand tu ouvres un projet, et « !connect » marche partout.
-- Godot ouvert : les images et les sons sont rangés tout de suite, les scènes et les scripts à la fermeture.
-- Un bouton « LogicFile » peut s'ajouter dans Godot 4.
-- Beaucoup de fichiers d'un coup, ou un lien douteux : LogicFile demande avant. Tout s'annule, et un fichier remis à sa place y reste.
+- « Connecter » a un assistant : dépose un fichier ou un dossier, il va au bon endroit, et LogicFile te dit pourquoi et vérifie ses liens.
+- Il comprend le contexte : fichiers du même nom, nom des dossiers (« slime » va dans « ennemis »), type, durée d'un son, taille d'une image, scène qui attend un fichier.
+- Rangement par type puis par nom : plusieurs fichiers « heros » se retrouvent dans « images/heros ».
+- Il hésite entre deux dossiers ? Il demande une fois. Tu le corriges avec « Ailleurs… » ou en déplaçant le fichier ? Il s'en souvient.
+- Il te prévient si un fichier a besoin d'un autre qui manque dans le projet.
+- Dans un dossier ordinaire, « Photos » ou « Musique » déjà là sont utilisés, sans créer « Images » ou « Audio » à côté.
+- Corrigé : un nouveau dossier « images » posé dans un projet devenait « images/images ».
+- Annuler un seul fichier d'un rangement remet aussi les liens des scènes vers lui, et les autres fichiers ne bougent pas.
