@@ -2,10 +2,12 @@
 
 LogicFile lit ce dépôt pour savoir si une nouvelle version existe. Chaque version est signée, et LogicFile refuse tout fichier modifié.
 
-Dernière version : [LogicFile 0.5.3 pour Windows](https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.5.3_x64-setup.exe)
+Dernière version : [LogicFile 0.6.0 pour Windows](https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.6.0_x64-setup.exe)
 
-- « Donne-moi le fichier sur la Première Guerre mondiale » : l'assistant remet le fichier dans la conversation. Ouvre-le, lis-le ici, copie-le ou glisse-le dans un message.
-- Il se souvient de ce qu'il vient de montrer : « donne-le moi », « ouvre-le », « résume-le », « convertis-le en PDF ».
-- Il ne dit plus qu'il n'a pas accès à tes fichiers, et les étoiles ** ont disparu de ses réponses.
-- « Convertis ces images » ne prend plus que des images. « Photos de classe » et « ordinateur » ne sont plus pris pour une demande de rangement.
-- La recherche comprend « 1ere guerre » et « Première Guerre » de la même façon.
+- Fichiers « .key » : une clé unique, écrite toute seule à la création. Clic droit > « Nouvelle clé », ou un fichier vide nommé « musique.key ».
+- Glisse une clé dans la conversation : « range le dossier qui contient cette clé ». L'assistant agit dans ce dossier-là, même si la clé USB a changé de lettre.
+- Une clé ne s'ouvre pas : un double-clic montre ce qu'elle désigne. Les rangements et les renommages ne la touchent jamais.
+- Tu peux aussi glisser n'importe quel fichier ou dossier dans la conversation.
+- Formulaires : une vraie fiche en onze rubriques (identité, adresse, entreprise, papiers, banque…). IBAN, SIRET, dates et numéros sont vérifiés pendant que tu écris.
+- Le dossier qui contient ces informations ne s'ouvre plus, ni dans LogicFile, ni dans l'Explorateur. IBAN et numéros personnels sont masqués et jamais remplis sans un clic.
+- « Créer une fiche PDF » : une fiche de renseignements avec les rubriques que tu choisis.
