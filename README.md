@@ -2,7 +2,8 @@
 
 LogicFile lit ce dépôt pour savoir si une nouvelle version existe. Chaque version est signée, et LogicFile refuse tout fichier modifié.
 
-Dernière version : [LogicFile 0.5.1 pour Windows](https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.5.1_x64-setup.exe)
+Dernière version : [LogicFile 0.5.2 pour Windows](https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.5.2_x64-setup.exe)
 
-- LogicFile se met à jour tout seul : un bouton « Mettre à jour » apparaît quand une nouvelle version sort.
-- Nouvelle commande !update dans la barre d'adresse.
+- Dossiers oubliés : « 60 images, rien d'ouvert depuis 1 an ». Une question par dossier : Voir, Garder ou Mettre à la corbeille.
+- Le contenu d'un dossier est revérifié juste avant de partir à la corbeille.
+- Regarder les miniatures ne fait plus passer une photo pour « ouverte récemment ».
