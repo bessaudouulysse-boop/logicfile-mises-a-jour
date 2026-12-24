@@ -2,8 +2,10 @@
 
 LogicFile lit ce dépôt pour savoir si une nouvelle version existe. Chaque version est signée, et LogicFile refuse tout fichier modifié.
 
-Dernière version : [LogicFile 0.5.2 pour Windows](https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.5.2_x64-setup.exe)
+Dernière version : [LogicFile 0.5.3 pour Windows](https://raw.githubusercontent.com/bessaudouulysse-boop/logicfile-mises-a-jour/main/LogicFile_0.5.3_x64-setup.exe)
 
-- Dossiers oubliés : « 60 images, rien d'ouvert depuis 1 an ». Une question par dossier : Voir, Garder ou Mettre à la corbeille.
-- Le contenu d'un dossier est revérifié juste avant de partir à la corbeille.
-- Regarder les miniatures ne fait plus passer une photo pour « ouverte récemment ».
+- « Donne-moi le fichier sur la Première Guerre mondiale » : l'assistant remet le fichier dans la conversation. Ouvre-le, lis-le ici, copie-le ou glisse-le dans un message.
+- Il se souvient de ce qu'il vient de montrer : « donne-le moi », « ouvre-le », « résume-le », « convertis-le en PDF ».
+- Il ne dit plus qu'il n'a pas accès à tes fichiers, et les étoiles ** ont disparu de ses réponses.
+- « Convertis ces images » ne prend plus que des images. « Photos de classe » et « ordinateur » ne sont plus pris pour une demande de rangement.
+- La recherche comprend « 1ere guerre » et « Première Guerre » de la même façon.
